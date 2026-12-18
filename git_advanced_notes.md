@@ -63,3 +63,11 @@ Now we have a **true branching history**:
 A true branching history occurs when two branches have different commits after their last common ancestor.
 
 In other words, the histories have diverged because each branch has evolved independently.
+
+
+
+
+.BEFORE PUSHING THINGS IN A LOCAL BRANCH TO THE REMOTE BRANCH, THE LOCAL BRANCH SHOULD HAVE A REMOTE BRANCH ASSOCIATED FIRST ! 
+
+---> git branch -u origin/new branch
+Rmq: upstream = Remote ---> Upstream tracking = Remote tracking 
