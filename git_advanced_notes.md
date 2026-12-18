@@ -69,5 +69,4 @@ In other words, the histories have diverged because each branch has evolved inde
 
 .BEFORE PUSHING THINGS IN A LOCAL BRANCH TO THE REMOTE BRANCH, THE LOCAL BRANCH SHOULD HAVE A REMOTE BRANCH ASSOCIATED FIRST ! 
 
----> git branch -u origin/new branch
-Rmq: upstream = Remote ---> Upstream tracking = Remote tracking 
+---> Publish branch with gitlens
