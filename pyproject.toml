@@ -8,7 +8,10 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "langchain[openai]>=1.7.0",
+    "mistralai>=3.12.0",
     "mlflow>=3.18.2",
+    "openai>=3.74.1",
 ]
 
 [project.scripts]
