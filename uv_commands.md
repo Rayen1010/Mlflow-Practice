@@ -31,3 +31,7 @@ VARIATIONS:
 
 - uv remove <package-name>
     
+4. RUNNING COMMANDS USING UV:
+---> uv run 
+It runs a command inside .venv, where the  packages are installed
+++++++ ---> without me activating the environnement myself !!!   
