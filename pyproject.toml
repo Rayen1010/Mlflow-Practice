@@ -12,6 +12,7 @@ dependencies = [
     "mistralai>=3.12.0",
     "mlflow>=3.18.2",
     "openai>=3.74.1",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]

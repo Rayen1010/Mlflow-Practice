@@ -1808,6 +1808,7 @@ dependencies = [
     { name = "mistralai" },
     { name = "mlflow" },
     { name = "openai" },
+    { name = "python-dotenv" },
 ]
 
 [package.metadata]
@@ -1816,6 +1817,7 @@ requires-dist = [
     { name = "mistralai", specifier = ">=3.12.0" },
     { name = "mlflow", specifier = ">=3.18.2" },
     { name = "openai", specifier = ">=3.74.1" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
 [[package]]
