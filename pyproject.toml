@@ -1,0 +1,19 @@
+[project]
+name = "mlflow-course"
+version = "0.1.0"
+description = "Practising Mlflow"
+readme = "README.md"
+authors = [
+    { name = "Rayen Ben Abdallah", email = "benabdallahrayeen@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mlflow>=3.18.2",
+]
+
+[project.scripts]
+mlflow-course = "mlflow_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
