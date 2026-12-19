@@ -30,3 +30,4 @@ VARIATIONS:
 ---> uv add mlflow == 2.15.0 
 
 - uv remove <package-name>
+    
