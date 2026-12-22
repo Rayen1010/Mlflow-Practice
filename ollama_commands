@@ -1,4 +1,29 @@
-HOW TO RUN AND PULL AN OLLAMA MODEL
+1. HOW TO RUN AND PULL AN OLLAMA MODEL
 ----> ollama pull llama3.2 (example)
 Ollama runs a server at http://localhost:11434 automatically.
+
+2. CHECKING IF OLLAMA IS ANSWERING USING ITS DEFAULT PORT: 11434
+
+---> curl.exe http://localhost:11434 (run it in terminal)
+Terminal Example : 
+(mlflow-course) PS C:\Users\rayan\Desktop\Mlops\Mlflow Course> curl.exe http://localhost:11434
+Ollama is running
+
+Rule of thumb: on Windows PowerShell, type curl.exe; on Linux, Mac or cmd, plain curl works.
+
+WHAT IS CURL?
+---> 
+What curl is
+curl = "Client for URLs": it's a web browser without the window.
+
+When you open http://localhost:11434 in Chrome, Chrome does two things:
+
+sends a request to that address ("give me what you have"), and
+draws the answer as a page.
+curl does only step 1. It sends the request and prints the raw answer in your terminal:
+
+
+curl.exe http://localhost:11434
+Ollama is running
+
 
