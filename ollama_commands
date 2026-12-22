@@ -1,0 +1,4 @@
+HOW TO RUN AND PULL AN OLLAMA MODEL
+----> ollama pull llama3.2 (example)
+Ollama runs a server at http://localhost:11434 automatically.
+
