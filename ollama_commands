@@ -26,4 +26,13 @@ curl does only step 1. It sends the request and prints the raw answer in your te
 curl.exe http://localhost:11434
 Ollama is running
 
+3. OLLAMA IS OpenAI-Compatible
+
+Ollama copied OpenAi's menu. It accepts the same OpenAi's endpoints like (/v1/chat/completions), the same order format and the same awnser format.
+
+The Openai library is just a messenger that speaks the "OpenAI language". Any server that speaks that language can answer.
+
+
+
+
 
